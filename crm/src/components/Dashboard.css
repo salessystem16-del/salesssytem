@@ -1,0 +1,127 @@
+.dashboard {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: var(--bg);
+}
+
+.dash-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 24px;
+  height: 60px;
+  background: var(--bg2);
+  border-bottom: 1px solid var(--border);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.dash-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.dash-logo {
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  background: var(--green);
+  color: #000;
+  font-weight: 800;
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.dash-name {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.dash-user-area {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.dash-user-badge {
+  background: var(--green-dim);
+  color: var(--green);
+  border: 1px solid rgba(0,255,136,0.3);
+  border-radius: 20px;
+  padding: 4px 12px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.btn-add {
+  background: var(--green);
+  color: #000;
+  border: none;
+  border-radius: 7px;
+  padding: 7px 14px;
+  font-weight: 700;
+  font-size: 13px;
+  transition: opacity 0.15s;
+}
+.btn-add:hover { opacity: 0.85; }
+
+.btn-logout {
+  background: transparent;
+  color: var(--text-dim);
+  border: 1px solid var(--border);
+  border-radius: 7px;
+  padding: 7px 14px;
+  font-size: 13px;
+  transition: all 0.15s;
+}
+.btn-logout:hover { color: var(--text); border-color: #555; }
+
+.dash-nav {
+  display: flex;
+  gap: 4px;
+  padding: 12px 24px 0;
+  background: var(--bg2);
+  border-bottom: 1px solid var(--border);
+}
+
+.nav-tab {
+  padding: 8px 16px;
+  border-radius: 7px 7px 0 0;
+  border: 1px solid transparent;
+  border-bottom: none;
+  background: transparent;
+  color: var(--text-dim);
+  font-size: 13px;
+  font-weight: 500;
+  transition: all 0.15s;
+  position: relative;
+  bottom: -1px;
+}
+
+.nav-tab:hover { color: var(--text); background: var(--bg3); }
+
+.nav-tab.active {
+  background: var(--bg);
+  color: var(--green);
+  border-color: var(--border);
+  font-weight: 600;
+}
+
+.dash-main {
+  flex: 1;
+  padding: 20px 24px;
+  overflow-x: auto;
+}
+
+.loading {
+  color: var(--text-dim);
+  text-align: center;
+  padding: 60px;
+  font-size: 15px;
+}

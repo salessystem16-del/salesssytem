@@ -1,0 +1,51 @@
+.notif-container {
+  position: fixed;
+  top: 70px;
+  right: 20px;
+  z-index: 999;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-width: 420px;
+}
+
+.notif {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 16px;
+  border-radius: 10px;
+  font-size: 13px;
+  font-weight: 500;
+  animation: slideIn 0.2s ease;
+  border: 1px solid;
+}
+
+@keyframes slideIn {
+  from { transform: translateX(40px); opacity: 0; }
+  to { transform: translateX(0); opacity: 1; }
+}
+
+.notif-danger {
+  background: rgba(255,60,60,0.15);
+  border-color: rgba(255,60,60,0.4);
+  color: #ff8888;
+}
+
+.notif-warning {
+  background: rgba(255,200,0,0.12);
+  border-color: rgba(255,200,0,0.35);
+  color: #ffd700;
+}
+
+.notif-close {
+  background: none;
+  border: none;
+  color: inherit;
+  opacity: 0.6;
+  font-size: 12px;
+  padding: 2px 4px;
+  flex-shrink: 0;
+}
+.notif-close:hover { opacity: 1; }
