@@ -1,0 +1,112 @@
+.lead-row {
+  background: var(--row-bg, var(--bg2));
+  transition: background 0.2s;
+}
+
+.lead-row td {
+  padding: 10px 12px;
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  vertical-align: middle;
+  white-space: nowrap;
+}
+
+.lead-row td:first-child {
+  border-left: 3px solid var(--row-text, var(--border));
+  border-radius: 6px 0 0 6px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.lead-row td:last-child {
+  border-right: 1px solid var(--border);
+  border-radius: 0 6px 6px 0;
+}
+
+.lead-row:hover td {
+  background: rgba(255,255,255,0.02);
+}
+
+.td-nowrap { white-space: nowrap; color: var(--text-dim); font-size: 13px; }
+.td-closer { font-weight: 500; }
+.td-setter { color: var(--text-dim); }
+.td-center { text-align: center; }
+
+/* TriState / BoolBtn */
+.tristate-btn, .bool-btn {
+  background: none;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 4px 10px;
+  font-size: 16px;
+  transition: all 0.12s;
+  min-width: 42px;
+}
+
+.tristate-btn:hover, .bool-btn:hover { border-color: #555; background: #1e1e1e; }
+
+.tristate-btn.yes, .bool-btn.yes { border-color: #00C85055; background: rgba(0,200,80,0.1); }
+.tristate-btn.no, .bool-btn.no   { border-color: #FF3C3C55; background: rgba(255,60,60,0.1); }
+.tristate-btn.none, .bool-btn.none { color: var(--text-dim); }
+
+/* Statut select */
+.td-statut { white-space: nowrap; }
+
+.statut-select {
+  background: #1a1a1a;
+  border: 1px solid currentColor;
+  border-radius: 6px;
+  padding: 5px 8px;
+  font-size: 13px;
+  font-weight: 600;
+  appearance: none;
+  cursor: pointer;
+  min-width: 180px;
+  white-space: nowrap;
+}
+
+.statut-select option {
+  background: #1a1a1a;
+  color: #fff;
+}
+
+/* Comment */
+.td-comment { min-width: 200px; }
+
+.comment-input {
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: 5px;
+  color: var(--text);
+  padding: 5px 8px;
+  font-size: 13px;
+  width: 100%;
+  min-width: 180px;
+  transition: border-color 0.15s;
+}
+
+.comment-input:hover { border-color: var(--border); }
+.comment-input:focus { border-color: var(--green); outline: none; background: #1a1a1a; }
+.comment-input::placeholder { color: #444; }
+
+/* Preuve checkbox */
+.preuve-check {
+  width: 18px;
+  height: 18px;
+  accent-color: var(--green);
+  cursor: pointer;
+}
+
+/* Delete btn */
+.btn-delete {
+  background: transparent;
+  border: 1px solid transparent;
+  color: #555;
+  border-radius: 5px;
+  padding: 4px 8px;
+  font-size: 12px;
+  transition: all 0.12s;
+}
+.btn-delete:hover { color: var(--red); border-color: var(--red); background: rgba(255,68,68,0.08); }
+
+.dim { color: #444; }
